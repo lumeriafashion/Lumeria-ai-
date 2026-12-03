@@ -1,0 +1,12 @@
+
+.font-serif, h1, h2, h3, h4, .font-serif * {
+    font-family: 'Cormorant Garamond', 'Playfair Display', Georgia, serif !important;
+}
+body {
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+    background-color: #faf7f2;
+}
+* { -webkit-font-smoothing: antialiased; }
+input[type="range"]::-webkit-slider-thumb {
+    background: #b45309;
+}
